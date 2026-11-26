@@ -13,43 +13,41 @@
 <meta property="og:title" content="Menu | Pink Choco">
 <meta property="og:description" content="See the Pink Choco menu: Pistachio Crunch, S'mores Fudge and Hazelnut Dream cookies, Scoopies, brownies, kataifi sweets, bento truffles and gift boxes.">
 <meta property="og:url" content="https://www.pinkchoco.example/menu.html">
-<meta property="og:image" content="https://www.pinkchoco.example/assets/img/pink-choco-cookie-tray.webp">
+<meta property="og:image" content="https://www.pinkchoco.example/assets/img/pink-choco-social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pink Choco: cookies, brownies, Scoopies and gift boxes on a pink gingham cloth">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.pinkchoco.example/assets/img/pink-choco-social-card.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Pinyon+Script&family=Caveat:wght@600;700&family=Courier+Prime:wght@400;700&display=swap">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="menu">
 <a class="skip" href="#main">Skip to content</a>
-<header class="hdr">
-<div class="hdr-in">
-<a class="brand" href="index.html" aria-label="Pink Choco, home"><img src="assets/img/pink-choco-logo.png" alt="" width="536" height="536"><span>Pink Choco</span></a>
+<header class="top">
+<div class="nav-row">
+<a class="brand brand-m" href="index.html" aria-label="Pink Choco, home"><img src="assets/img/pink-choco-logo.png" alt="" width="536" height="536"></a>
 <nav class="main" aria-label="Main" data-open="false">
-<a href="index.html">Home</a>
+<a class="home-l" href="index.html">Home</a>
 <a href="menu.html" aria-current="page">Menu</a>
 <a href="pop-ups.html">Pop-ups</a>
+<a class="brand" href="index.html" aria-label="Pink Choco, home"><img src="assets/img/pink-choco-logo.png" alt="" width="536" height="536"></a>
 <a href="gifts-and-custom-orders.html">Gifts and orders</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
 </nav>
-<a class="btn sm" href="gifts-and-custom-orders.html#inquiry" aria-label="Your box and inquiry form"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 9h18v12H3zM2 5h20v4H2zM12 5v16"/></svg><span class="lbl">Your box</span><span class="n" data-count hidden>0</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </header>
 <main id="main" tabindex="-1">
-<section class="band b-cocoa pagehead scal-b">
-<div class="wrap pagehead-grid">
-<div>
-<h1>Menu</h1>
-<p class="kicker">Everything we bake. No cart, just a conversation.</p>
-</div>
-<div class="page-art"><figure class="print " style="--r:4deg;right:0;top:0"><span class="tape" aria-hidden="true"></span><img src="assets/img/pink-choco-nuttyspresso-cookies.webp" alt="A stack of Nuttyspresso walnut cookies on a pink background" width="524" height="632" loading="lazy" decoding="async"></figure><figure class="print " style="--r:-5deg;left:0;bottom:0"><img src="assets/img/pink-choco-baked-cookie-cups.webp" alt="Four baked cookie cups on a tray" width="526" height="642" loading="lazy" decoding="async"></figure></div>
-</div>
+<section class="ph dripped drip-blush">
+<div class="wrap"><h1>Menu</h1><p>Everything we bake. No cart, just a conversation.</p></div>
 </section>
-<section class="pad" aria-label="Menu items">
+<section class="pad" style="padding-top:clamp(4rem,8vw,6rem)" aria-label="Menu items">
 <div class="wrap">
-<p class="sec-lede">Prices and availability change with the season, so we confirm them when you inquire. Add anything you&rsquo;re curious about to your box and we&rsquo;ll carry it over to the form.</p>
+<p class="center mid" style="max-width:36rem">Prices and availability change with the season, so we confirm them when you inquire. Add anything you&rsquo;re curious about to your box and we&rsquo;ll carry it over to the form.</p>
 <div class="toolbar">
 <div class="seg" role="group" aria-label="Filter the menu">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -59,79 +57,79 @@
 </div>
 <p class="count" id="shown" aria-live="polite">Showing 12 of 12</p>
 </div>
-<div class="cards">
-<article class="card item" data-cat="cookies">
-<div class="plate"><img src="assets/img/flavor-pistachio-crunch.webp" alt="A Pistachio Crunch cookie with green drizzle" width="240" height="240" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-pistachio">Pistachio Crunch</h3><p>A chewy cookie with a pistachio-green drizzle.</p></div>
-<div class="card-foot"><span class="tag">Cookies</span>
+<div class="tags">
+<div class="tagc item" data-cat="cookies"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/flavor-pistachio-crunch.webp" alt="A Pistachio Crunch cookie with green drizzle" width="240" height="240" loading="lazy" decoding="async"></div>
+<h3 id="n-pistachio">Pistachio Crunch</h3><p>A chewy cookie with a pistachio-green drizzle.</p>
+<div class="tag-foot"><span class="tag-cat">cookies</span>
 <button class="add" type="button" data-add="pistachio" data-name="Pistachio Crunch" data-img="flavor-pistachio-crunch" aria-pressed="false" aria-describedby="n-pistachio"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="cookies">
-<div class="plate"><img src="assets/img/flavor-smores-fudge.webp" alt="A dark S&rsquo;mores Fudge cookie with graham crackers on top" width="240" height="240" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-smores">S&rsquo;mores Fudge</h3><p>A dark fudge cookie topped with graham crackers.</p></div>
-<div class="card-foot"><span class="tag">Cookies</span>
+</div></div>
+<div class="tagc item" data-cat="cookies"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/flavor-smores-fudge.webp" alt="A dark S&rsquo;mores Fudge cookie with graham crackers on top" width="240" height="240" loading="lazy" decoding="async"></div>
+<h3 id="n-smores">S&rsquo;mores Fudge</h3><p>A dark fudge cookie topped with graham crackers.</p>
+<div class="tag-foot"><span class="tag-cat">cookies</span>
 <button class="add" type="button" data-add="smores" data-name="S’mores Fudge" data-img="flavor-smores-fudge" aria-pressed="false" aria-describedby="n-smores"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="cookies">
-<div class="plate"><img src="assets/img/flavor-hazelnut-dream.webp" alt="A golden Hazelnut Dream cookie" width="240" height="240" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-hazelnut">Hazelnut Dream</h3><p>A golden cookie with a hazelnut-chocolate crunch on top.</p></div>
-<div class="card-foot"><span class="tag">Cookies</span>
+</div></div>
+<div class="tagc item" data-cat="cookies"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/flavor-hazelnut-dream.webp" alt="A golden Hazelnut Dream cookie" width="240" height="240" loading="lazy" decoding="async"></div>
+<h3 id="n-hazelnut">Hazelnut Dream</h3><p>A golden cookie with a hazelnut-chocolate crunch on top.</p>
+<div class="tag-foot"><span class="tag-cat">cookies</span>
 <button class="add" type="button" data-add="hazelnut" data-name="Hazelnut Dream" data-img="flavor-hazelnut-dream" aria-pressed="false" aria-describedby="n-hazelnut"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="cookies">
-<div class="plate"><img src="assets/img/flavor-bueno-cookie.webp" alt="A dark chocolate cookie topped with a Bueno piece" width="240" height="240" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-bueno">Bueno Cookie</h3><p>A dark chocolate cookie with a Bueno piece on top.</p></div>
-<div class="card-foot"><span class="tag">Cookies</span>
+</div></div>
+<div class="tagc item" data-cat="cookies"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/flavor-bueno-cookie.webp" alt="A dark chocolate cookie topped with a Bueno piece" width="240" height="240" loading="lazy" decoding="async"></div>
+<h3 id="n-bueno">Bueno Cookie</h3><p>A dark chocolate cookie with a Bueno piece on top.</p>
+<div class="tag-foot"><span class="tag-cat">cookies</span>
 <button class="add" type="button" data-add="bueno" data-name="Bueno Cookie" data-img="flavor-bueno-cookie" aria-pressed="false" aria-describedby="n-bueno"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="cookies">
-<div class="plate"><img src="assets/img/pink-choco-nuttyspresso-cookies.webp" alt="A stack of Nuttyspresso walnut cookies on a pink background" width="524" height="632" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-nutty">Nuttyspresso</h3><p>Walnut cookies, stacked high.</p></div>
-<div class="card-foot"><span class="tag">Cookies</span>
+</div></div>
+<div class="tagc item" data-cat="cookies"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-nuttyspresso-cookies.webp" alt="A stack of Nuttyspresso walnut cookies on a pink background" width="524" height="632" loading="lazy" decoding="async"></div>
+<h3 id="n-nutty">Nuttyspresso</h3><p>Walnut cookies, stacked high.</p>
+<div class="tag-foot"><span class="tag-cat">cookies</span>
 <button class="add" type="button" data-add="nutty" data-name="Nuttyspresso" data-img="pink-choco-nuttyspresso-cookies" aria-pressed="false" aria-describedby="n-nutty"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="bakes">
-<div class="plate"><img src="assets/img/pink-choco-baked-cookie-cups.webp" alt="Four baked cookie cups on a tray" width="526" height="642" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-scoopies">Scoopies</h3><p>Baked cookie cups in a window box, topped and ready to scoop.</p></div>
-<div class="card-foot"><span class="tag">Bakes</span>
+</div></div>
+<div class="tagc item" data-cat="bakes"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-baked-cookie-cups.webp" alt="Four baked cookie cups on a tray" width="526" height="642" loading="lazy" decoding="async"></div>
+<h3 id="n-scoopies">Scoopies</h3><p>Baked cookie cups in a window box, topped and ready to scoop.</p>
+<div class="tag-foot"><span class="tag-cat">bakes</span>
 <button class="add" type="button" data-add="scoopies" data-name="Scoopies" data-img="pink-choco-baked-cookie-cups" aria-pressed="false" aria-describedby="n-scoopies"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="bakes">
-<div class="plate"><img src="assets/img/pink-choco-fudgy-brownie.webp" alt="A hand holding a fudgy brownie" width="372" height="300" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-brownies">Brownies</h3><p>Fudgy brownie squares, great for sharing.</p></div>
-<div class="card-foot"><span class="tag">Bakes</span>
+</div></div>
+<div class="tagc item" data-cat="bakes"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-fudgy-brownie.webp" alt="A hand holding a fudgy brownie" width="372" height="300" loading="lazy" decoding="async"></div>
+<h3 id="n-brownies">Brownies</h3><p>Fudgy brownie squares, great for sharing.</p>
+<div class="tag-foot"><span class="tag-cat">bakes</span>
 <button class="add" type="button" data-add="brownies" data-name="Brownies" data-img="pink-choco-fudgy-brownie" aria-pressed="false" aria-describedby="n-brownies"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="bakes">
-<div class="plate"><img src="assets/img/pink-choco-kataifi-sweet.webp" alt="A kataifi sweet pulled open to show the green filling" width="526" height="642" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-kataifi">Kataifi sweets</h3><p>A chewy chocolate shell with a pistachio kataifi filling.</p></div>
-<div class="card-foot"><span class="tag">Bakes</span>
+</div></div>
+<div class="tagc item" data-cat="bakes"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-kataifi-sweet.webp" alt="A kataifi sweet pulled open to show the green filling" width="526" height="642" loading="lazy" decoding="async"></div>
+<h3 id="n-kataifi">Kataifi sweets</h3><p>A chewy chocolate shell with a pistachio kataifi filling.</p>
+<div class="tag-foot"><span class="tag-cat">bakes</span>
 <button class="add" type="button" data-add="kataifi" data-name="Kataifi sweets" data-img="pink-choco-kataifi-sweet" aria-pressed="false" aria-describedby="n-kataifi"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="gifts">
-<div class="plate"><img src="assets/img/pink-choco-bento-truffles.webp" alt="Chocolate truffles in cream bento boxes" width="526" height="630" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-truffles">Bento truffles</h3><p>Cocoa-dusted truffles in a little bento box with a ribbon.</p></div>
-<div class="card-foot"><span class="tag">Gifts</span>
+</div></div>
+<div class="tagc item" data-cat="gifts"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-bento-truffles.webp" alt="Chocolate truffles in cream bento boxes" width="526" height="630" loading="lazy" decoding="async"></div>
+<h3 id="n-truffles">Bento truffles</h3><p>Cocoa-dusted truffles in a little bento box with a ribbon.</p>
+<div class="tag-foot"><span class="tag-cat">gifts</span>
 <button class="add" type="button" data-add="truffles" data-name="Bento truffles" data-img="pink-choco-bento-truffles" aria-pressed="false" aria-describedby="n-truffles"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="gifts">
-<div class="plate"><img src="assets/img/pink-choco-christmas-gift-boxes.webp" alt="Kraft and pink Christmas gift boxes with tags" width="526" height="642" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-xmas">Christmas boxes</h3><p>Kraft and pink boxes with tags, ribbons and a mix of treats.</p></div>
-<div class="card-foot"><span class="tag">Gifts</span>
+</div></div>
+<div class="tagc item" data-cat="gifts"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-christmas-gift-boxes.webp" alt="Kraft and pink Christmas gift boxes with tags" width="526" height="642" loading="lazy" decoding="async"></div>
+<h3 id="n-xmas">Christmas boxes</h3><p>Kraft and pink boxes with tags, ribbons and a mix of treats.</p>
+<div class="tag-foot"><span class="tag-cat">gifts</span>
 <button class="add" type="button" data-add="xmas" data-name="Christmas boxes" data-img="pink-choco-christmas-gift-boxes" aria-pressed="false" aria-describedby="n-xmas"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="gifts">
-<div class="plate"><img src="assets/img/pink-choco-ribboned-cookie-boxes.webp" alt="Cookie boxes tied with brown ribbon on a pink gingham cloth" width="526" height="642" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-ribbon">Ribboned cookie boxes</h3><p>Cookies tied up in ribbon, ready to give.</p></div>
-<div class="card-foot"><span class="tag">Gifts</span>
+</div></div>
+<div class="tagc item" data-cat="gifts"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/pink-choco-ribboned-cookie-boxes.webp" alt="Cookie boxes tied with brown ribbon on a pink gingham cloth" width="526" height="642" loading="lazy" decoding="async"></div>
+<h3 id="n-ribbon">Ribboned cookie boxes</h3><p>Cookies tied up in ribbon, ready to give.</p>
+<div class="tag-foot"><span class="tag-cat">gifts</span>
 <button class="add" type="button" data-add="ribbon" data-name="Ribboned cookie boxes" data-img="pink-choco-ribboned-cookie-boxes" aria-pressed="false" aria-describedby="n-ribbon"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
-<article class="card item" data-cat="gifts">
-<div class="plate"><img src="assets/img/poster-freshman-starter-pack.webp" alt="The Freshman starter pack poster showing a keychain with mini treats and scrunchies" width="524" height="636" loading="lazy" decoding="async"></div>
-<div class="card-body"><h3 id="n-freshman">Freshman starter pack</h3><p>A keychain-style pack made for the freshmen at HAU.</p></div>
-<div class="card-foot"><span class="tag">Gifts</span>
+</div></div>
+<div class="tagc item" data-cat="gifts"><div class="tag-in">
+<div class="tag-photo"><img src="assets/img/poster-freshman-starter-pack.webp" alt="The Freshman starter pack poster showing a keychain with mini treats and scrunchies" width="524" height="636" loading="lazy" decoding="async"></div>
+<h3 id="n-freshman">Freshman starter pack</h3><p>A keychain-style pack made for the freshmen at HAU.</p>
+<div class="tag-foot"><span class="tag-cat">gifts</span>
 <button class="add" type="button" data-add="freshman" data-name="Freshman starter pack" data-img="poster-freshman-starter-pack" aria-pressed="false" aria-describedby="n-freshman"><span class="off">Add to box</span><span class="on">In your box</span></button></div>
-</article>
+</div></div>
 </div>
 <div class="menu-end">
 <p style="margin:0;font-weight:600">Don&rsquo;t see what you want? Ask us about custom flavors and boxes.</p>
@@ -139,12 +137,12 @@
 </div>
 </div>
 </section>
+</main>
 <div class="tray" id="tray" hidden>
 <span class="tray-imgs" aria-hidden="true"></span>
 <b id="traycount">0 picks</b>
 <a class="btn sm" href="gifts-and-custom-orders.html#inquiry">Send inquiry</a>
 </div>
-</main>
 <footer class="foot">
 <div class="wrap">
 <div class="foot-grid">
@@ -174,7 +172,6 @@
 </div>
 <div class="foot-bottom">&copy; <span data-year>2026</span> Pink Choco. Cookies, brownies, Scoopies and gift boxes.</div>
 </div>
-<div class="gingham-strip" aria-hidden="true"></div>
 </footer>
 <script src="js/main.js"></script>
 </body>

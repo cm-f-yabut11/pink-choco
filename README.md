@@ -4,7 +4,7 @@ Plain HTML, CSS and JavaScript. No database, no build step, nothing to install.
 
 ```
 index.html                      Home
-menu.html                       Menu (filter + "Add to box")
+menu.html                       Menu (hang tags, filter + "Add to box")
 pop-ups.html                    Pop-ups
 gifts-and-custom-orders.html    Gifts, custom orders and the inquiry form
 about.html                      About

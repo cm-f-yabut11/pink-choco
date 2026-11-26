@@ -18,12 +18,6 @@
 
   /* ---- footer year, time-of-day greeting ---- */
   $$('[data-year]').forEach(function (n) { n.textContent = new Date().getFullYear(); });
-  $$('[data-greet]').forEach(function (n) {
-    try {
-      var h = +new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Asia/Manila' }).format(new Date());
-      n.textContent = (h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening') + ', cookie lover.';
-    } catch (e) { n.textContent = 'Hello, cookie lover.'; }
-  });
 
   /* ---- mobile navigation ---- */
   var toggle = $('.nav-toggle');
@@ -69,16 +63,10 @@
     });
 
     var hero = $('.hero');
-    var glow = $('.cloth.glow');
     var px = null, py = null, raf = 0;
     var frame = function () {
       raf = 0;
       if (px === null) return;
-      if (glow) {
-        var gr = glow.getBoundingClientRect();
-        glow.style.setProperty('--mx', (px - gr.left) + 'px');
-        glow.style.setProperty('--my', (py - gr.top) + 'px');
-      }
       if (reduce || !finePointer) return;
       chars.forEach(function (c) {
         var r = c.getBoundingClientRect();
@@ -97,7 +85,6 @@
       hero.addEventListener('pointermove', function (e) { px = e.clientX; py = e.clientY; if (!raf) raf = requestAnimationFrame(frame); });
       hero.addEventListener('pointerleave', function () {
         px = null;
-        if (glow) { glow.style.setProperty('--mx', '-999px'); glow.style.setProperty('--my', '-999px'); }
         chars.forEach(function (c) { c.style.transform = ''; c.style.fontVariationSettings = ''; c._on = false; });
       });
     }
@@ -281,5 +268,30 @@
     [fields.name, fields.contact].forEach(function (f) {
       f.addEventListener('input', function () { f.setAttribute('aria-invalid', 'false'); });
     });
+  }
+
+  /* ---- cookie crumbs when you hover an "Add to box" button or a flavor chip ---- */
+  if (!reduce && finePointer) {
+    var crumb = function (host) {
+      if (host._crumbs) return;
+      host._crumbs = true;
+      setTimeout(function () { host._crumbs = false; }, 700);
+      var dark = host.classList.contains('chip');
+      var colors = dark ? ['#F7D777', '#D9BC92', '#F08FAA', '#FFF6EE'] : ['#3A1D14', '#5B2F22', '#B8935F', '#E0A93B'];
+      var n = 9;
+      for (var i = 0; i < n; i++) {
+        var c = doc.createElement('span');
+        c.className = 'crumb';
+        c.setAttribute('aria-hidden', 'true');
+        var a = (Math.PI * 2 * i) / n + Math.random() * 0.6;
+        var d = 32 + Math.random() * 26;
+        var s = 6 + Math.random() * 6;
+        c.style.cssText = 'left:' + (20 + Math.random() * 60) + '%;top:' + (30 + Math.random() * 40) + '%;width:' + s + 'px;height:' + (s * (0.7 + Math.random() * 0.5)) + 'px;background:' + colors[i % colors.length] +
+          ';--dx:' + (Math.cos(a) * d).toFixed(1) + 'px;--dy:' + (Math.sin(a) * d * 0.8 - 8).toFixed(1) + 'px;--rot:' + Math.round(Math.random() * 360 - 180) + 'deg';
+        host.appendChild(c);
+        setTimeout((function (el) { return function () { if (el.parentNode) el.parentNode.removeChild(el); }; })(c), 750);
+      }
+    };
+    $$('.add, .chip').forEach(function (b) { b.addEventListener('pointerenter', function () { crumb(b); }); });
   }
 })();
