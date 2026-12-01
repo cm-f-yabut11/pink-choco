@@ -21,7 +21,7 @@ Open `index.html` in a browser, or run `npx serve .` in this folder.
 ## Before launch
 
 - Replace `https://www.pinkchoco.example` with the real domain in every `canonical`, `og:` tag, `sitemap.xml`, `robots.txt` and the JSON-LD block in `index.html`.
-- Fill in every `[BRACKETED]` item (reply time, next pop-up, Messenger and Viber links, email, story, FAQ answers, delivery areas).
+- Photos for Chocolate Chip, Tiramisu and Red Velvet are placeholders (assets/img/photo-coming-soon.webp). Replace them with the real photos in scripts or by editing menu.html.
 - Swap the photos in `assets/img/` for the original files from the owner. The current ones were cropped from Instagram screenshots and look soft at large sizes.
 - Optional: paste a Formspree URL into `FORM_ENDPOINT` at the top of `js/main.js` to receive inquiries by email. Until then, the form builds a message the visitor copies into an Instagram DM.
 - Home page "Fill a box" and the menu's "Add to box" share one list (saved in the browser only) that carries into the inquiry form.
